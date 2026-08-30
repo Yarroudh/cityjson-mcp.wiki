@@ -10,11 +10,13 @@ Most tools operate on a `dataset_id`, a handle such as `cj_a1b2c3d4e5f6`. A hand
 
 Transformations are immutable: they create a new managed file and return a new `dataset_id`; they do not overwrite the source. A typical workflow is:
 
+```mermaid
 flowchart LR
     A[cityjson_import] --> B[cityjson_info / cityjson_query]
     B --> C[transformation(s)]
     C --> D[cityjson_validate]
     D --> E[cityjson_download]
+```
 
 ### Backends
 
