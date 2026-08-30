@@ -12,10 +12,10 @@ Transformations are immutable: they create a new managed file and return a new `
 
 ```mermaid
 flowchart LR
-    A[cityjson_import] --> B[cityjson_info / cityjson_query]
-    B --> C[transformation(s)]
-    C --> D[cityjson_validate]
-    D --> E[cityjson_download]
+    A["cityjson_import"] --> B["cityjson_info / cityjson_query"]
+    B --> C["transformation(s)"]
+    C --> D["cityjson_validate"]
+    D --> E["cityjson_download"]
 ```
 
 ### Backends
