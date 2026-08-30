@@ -34,18 +34,20 @@ Datum adds a visual workflow around these tools. It provides file import, conver
 
 ## How the pieces connect
 
-```text
-CityJSON file
-      ↓
-Datum browser interface
-      ↓
-Datum server
-      ↓
-Language model with tool support
-      ↓
-CityJSON MCP server
-      ↓
-Native JavaScript, cjio, cjval, val3dity, CityGML Tools, and cjdb
+```mermaid
+flowchart TD
+    A["CityJSON file"]
+    B["Datum browser interface"]
+    C["Datum server"]
+    D["Language model with tool support"]
+    E["CityJSON MCP server"]
+    F["Native JavaScript, cjio, cjval, val3dity, CityGML Tools, and cjdb"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
 ```
 
 The language model decides which MCP tool to call. The MCP server validates the parameters, runs the relevant implementation, and returns structured results. Datum shows progress and keeps the current dataset handle attached to the conversation.
