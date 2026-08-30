@@ -1,6 +1,6 @@
 # CityJSON MCP tool reference
 
-This page documents all 37 tools exposed by `cityjson-toolbox-mcp`. It is generated from the current tool schemas and implementations, not merely from example prompts.
+This page documents all 37 tools exposed by the CityJSON MCP server. It is generated from the current tool schemas and implementations, not merely from example prompts.
 
 ## How the toolbox works
 
